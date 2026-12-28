@@ -6,7 +6,7 @@
 
 - 本仓库是个人自用 Superpowers Routing 的唯一修改源，运行版安装到 Codex 技能目录的 `superpowers-routing/`。
 - 运行版只安装 `SKILL.md`、`agents/openai.yaml`、`references/delivery.md`、`references/dispatch.md`、`references/quality.md`、`references/recovery.md`、`references/research.md`，并保留目录层级。
-- `README.md`、`AGENTS.md`、`CHANGELOG.md`、`.superpowers/`、Git 元数据及后续测试文档只留母版，不安装。
+- `README.md`、`AGENTS.md`、`CHANGELOG.md`、`FEEDBACK.md`、`.superpowers/`、Git 元数据及后续测试文档只留母版，不安装。
 - 初始管理基线为 `v2.5.0`（`695a827`），当时的运行文件保留原有 `v2.5` 字样。
 
 ## 保护原则
@@ -23,6 +23,12 @@
 - 先核对真实文件、规则和历史证据，区分单次执行偏差、项目特有要求、宿主或原生技能限制，以及 Routing 规则缺失、冲突或歧义。
 - 不因一次模型执行偏差直接增加规则。现有规则已足够时，结论为无需修改。
 - 修改前说明依据、范围、行为影响和验证方式。小修展示完整最小 diff，机制变更按设计与计划两关处理。证据不足时先只读核实。
+
+## 实战复盘与自主维护
+
+- 用户要求复盘时，只读查找指定项目或对话及直接相关的接续记录。范围不明先澄清，证据不足说明缺口，不猜测当时版本。
+- 可自主将有依据且有复用价值的发现记入本地 `FEEDBACK.md`，合并同因项、更新状态并回报编号。用户要求只读或暂不落盘时只在对话中反馈。
+- 只留脱敏摘要，不存项目名、对话链接或 ID、原文、源码、日志及凭据。复盘授权不含修改其他文件、提交、推送、安装或发布。
 
 ## 修改边界
 
